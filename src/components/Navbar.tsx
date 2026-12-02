@@ -14,7 +14,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-ivory/95 backdrop-blur-none">
-      <nav aria-label="Primary" className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-5 sm:px-8">
+      <nav aria-label="Primary" className="mx-auto flex h-14 w-full max-w-5xl items-center justify-between px-5 sm:px-8">
         <a href="#top" className="text-sm font-semibold tracking-tight">{profile.name}</a>
 
         <ul className="hidden items-center gap-7 md:flex">

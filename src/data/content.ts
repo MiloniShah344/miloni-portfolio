@@ -7,7 +7,7 @@ export type Project = {
   tech: string[];
   /** Leave undefined until the link exists; a placeholder is shown instead. */
   github?: string;
-  demo?: string;
+  // demo?: string;
   badge?: string;
 };
 
@@ -73,6 +73,7 @@ export const projects: Project[] = [
       "Authentication, streak tracking, gamification and productivity dashboards.",
     ],
     tech: ["Next.js", "NestJS", "PostgreSQL", "TypeORM", "Supabase"],
+    github: "https://github.com/MiloniShah344/LifeOS",
   },
   {
     name: "Momentum",
@@ -82,6 +83,7 @@ export const projects: Project[] = [
       "Authentication, workout management and achievement systems.",
     ],
     tech: ["Next.js", "NestJS", "PostgreSQL", "TypeORM", "Supabase"],
+    github: "https://github.com/MiloniShah344/Momentum",
   },
   {
     name: "ReadFlow+",
@@ -91,17 +93,19 @@ export const projects: Project[] = [
       "Secure authentication and personalised dashboards.",
     ],
     tech: ["Next.js", "NestJS", "PostgreSQL", "TypeORM", "Supabase"],
+    github: "https://github.com/MiloniShah344/Readflow-Plus",
   },
   {
     name: "FilmCocoon",
     tagline: "Director Portfolio & Business Website",
-    badge: "Live client project",
+    // badge: "Live client project",
     features: [
       "Developed and deployed a responsive portfolio website for a film director.",
       "Integrated contact and email functionality.",
       "Worked directly with the client to understand requirements.",
     ],
     tech: ["MERN Stack"],
+    github: "https://github.com/MiloniShah344/Filmcocoon",
   },
   {
     name: "Connecting Goodness",
@@ -113,6 +117,7 @@ export const projects: Project[] = [
       "Responsive interface using Material UI.",
     ],
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    github: "https://github.com/MiloniShah344/Community-Service-Platform",
   },
 ];
 
